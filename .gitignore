@@ -112,3 +112,7 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Easy Peasy First Person Controller (Asset Store) - kendi kopyalarimiz Assets/scripts ve Assets/prefabs altinda
+/[Aa]ssets/EasyPeasyFirstPersonController/
+/[Aa]ssets/EasyPeasyFirstPersonController.meta
